@@ -157,7 +157,7 @@ http://localhost:8069/
 📌 Nếu bạn có câu hỏi hoặc cần hỗ trợ liên quan đến hệ thống:
 
 * 🎓 **Đơn vị**: Khoa Công nghệ Thông tin – Đại học Đại Nam
-* 📧 **Email**: [nguyennguyenvh09@gmail.com](mailto:nguyennguyenvh09@gmail.com)
+* 📧 **Email**: [hoaikhong.15052004@gmail.com](mailto:hoaikhong.15052004@gmail.com)
 * 🌐 **Website**: [https://dainam.edu.vn/vi/khoa-cong-nghe-thong-tin](https://dainam.edu.vn/vi/khoa-cong-nghe-thong-tin)
 * 🔗 **GitLab**: [https://gitlab.com/anhlta/odoo-fitdnu](https://gitlab.com/anhlta/odoo-fitdnu)
 * 💬 **AIoTLab**: [https://www.facebook.com/DNUAIoTLab](https://www.facebook.com/DNUAIoTLab)
